@@ -1,0 +1,15 @@
+node_modules/
+frontend/dist/
+backend/bin/
+backend/obj/
+backend/wwwroot/
+backend/data/
+backend/App_Data/
+*.db
+*.db-shm
+*.db-wal
+artifacts/
+.vs/
+.env
+*.log
+*.tsbuildinfo

@@ -1,0 +1,17 @@
+{
+  "name": "peopleflow-hrm",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix frontend ci && dotnet restore backend",
+    "build": "npm --prefix frontend run build && dotnet build backend --configuration Release",
+    "start": "dotnet run --project backend --no-launch-profile --urls http://localhost:5080",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test:e2e": "node scripts/e2e.mjs",
+    "test:api": "node scripts/api-smoke.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0"
+  }
+}
